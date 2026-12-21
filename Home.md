@@ -35,6 +35,7 @@ The fire at **0 FULL** means every measured slot is occupied. Loadsmith does not
 | Find out why a move stopped or a button is locked | [Troubleshooting](https://github.com/LML-Studio/Loadsmith/wiki/Troubleshooting) |
 | Understand what can be split and merged | [Inventory and queue](https://github.com/LML-Studio/Loadsmith/wiki/Inventory) |
 | Check build coverage or test the addon in game | [Compatibility and validation](https://github.com/LML-Studio/Loadsmith/wiki/Validation) |
+| Check known issues, workarounds and proposed features | [Field notes](https://github.com/LML-Studio/Loadsmith/wiki/Field-notes) |
 
 English is the default. Use `/loadsmith lang fr` for French or `/loadsmith lang en` for English.
 

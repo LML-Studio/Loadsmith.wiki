@@ -6,6 +6,7 @@
 
 - [Install or update](https://github.com/LML-Studio/Loadsmith/wiki/Installation)
 - [Controls and display](https://github.com/LML-Studio/Loadsmith/wiki/Controls)
+- [Known issues and ideas](https://github.com/LML-Studio/Loadsmith/wiki/Field-notes)
 - [Troubleshooting](https://github.com/LML-Studio/Loadsmith/wiki/Troubleshooting)
 
 **Under the plate**
