@@ -1,10 +1,10 @@
 # Fixes and recovery
 
-**LoadSmith 3.0.0** · [Regression tests](https://github.com/LML-Studio/LoadSmith/tree/main/tests) · [Report history](https://github.com/LML-Studio/LoadSmith/issues)
+**LoadSmith 3.0.0** · [Regression tests](https://github.com/LML-Studio/LoadSmith/tree/v3.0.0/tests) · [Report history](https://github.com/LML-Studio/LoadSmith/issues)
 
 ## What changed
 
-The four problems below were reproduced in simulation before the fixes. The corrected ZIP passed the regression tests. Real-client timing and input still require [in-game verification](https://github.com/LML-Studio/LoadSmith/wiki/Validation).
+The four problems below were reproduced in simulation before the fixes. The corrected ZIP passed the regression tests. Real-client timing and input still require [in-game verification](https://github.com/LML-Studio/Loadsmith/wiki/Validation).
 
 | Situation | Expected in 3.0.0 | If the problem persists |
 |---|---|---|
@@ -18,11 +18,17 @@ The four problems below were reproduced in simulation before the fixes. The corr
 1. Use `/lsm stop`. A move already submitted can still finish.
 2. Let the bags settle. Check the cursor, the original stack and the single before taking another action.
 3. Only combine a single manually if you know where it belongs. A code update cannot reconstruct a record that was already lost.
-4. If the issue recurs, follow the [reporting guide](https://github.com/LML-Studio/LoadSmith/wiki/Troubleshooting).
+4. If the issue recurs, follow the [reporting guide](https://github.com/LML-Studio/Loadsmith/wiki/Troubleshooting).
 
 ## How to read the priority
 
 Value ranges from 1 for polish to 5 for item integrity. Effort ranges from 1 for a small local change to 5 for a redesign, including verification. Double the value and subtract effort. **P1** starts at 8, **P2** covers 4–7 and **P3** covers 3 or less. These are estimates for planning. They say nothing about how often a problem happens.
+
+## In review · Forge preview
+
+The [draft pull request](https://github.com/LML-Studio/Loadsmith/pull/6) adds a community-requested choice of which item to split first. The same preview introduces **Stack All**, an animated full-inventory signal, tools that extend on hover and earlier checks for confirmed transfers. These changes are separate from the four release fixes above. [See the gestures and their limits](https://github.com/LML-Studio/Loadsmith/wiki/Forge-preview).
+
+**Protect deliberate splits.** Plain **Free 1** still returns only tracked singles. Shift-clicking the right tool can also merge stacks you separated yourself. Choosing a preferred item for **Fill** does not exclude other items from **Stack All**.
 
 ## Ideas under discussion
 
@@ -32,4 +38,4 @@ These are proposals for a future version. There are no commands for them in 3.0.
 2. **Protected supplies** would let you exclude favorite stacks from Fill while still using the rest.
 3. **Undo last Fill** would offer to return only the last run’s confirmed singles after rechecking each identity, position and stack limit.
 
-[Home](https://github.com/LML-Studio/LoadSmith/wiki) · [Troubleshooting and reporting](https://github.com/LML-Studio/LoadSmith/wiki/Troubleshooting) · [Run a player check](https://github.com/LML-Studio/LoadSmith/wiki/Validation)
+[Home](https://github.com/LML-Studio/Loadsmith/wiki) · [Troubleshooting and reporting](https://github.com/LML-Studio/Loadsmith/wiki/Troubleshooting) · [Run a player check](https://github.com/LML-Studio/Loadsmith/wiki/Validation)

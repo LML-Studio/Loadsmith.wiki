@@ -6,7 +6,7 @@
 
 | What you see | What to do |
 | --- | --- |
-| No forge | Type `/loadsmith`, then `/lsm reset` to restore its position and size. If the game does not recognize either command, check the [folder layout and AddOns list](https://github.com/LML-Studio/LoadSmith/wiki/Installation). |
+| No forge | Type `/loadsmith`, then `/lsm reset` to restore its position and size. If the game does not recognize either command, check the [folder layout and AddOns list](https://github.com/LML-Studio/Loadsmith/wiki/Installation). |
 | **? WAIT** or **Bags unavailable** | Wait for inventory and item data to load. Move the pointer off the control and back to refresh. Check the game’s own bags first. |
 | **Action paused** or **Cursor occupied** | Be alive and out of combat. Finish targeting any spell and put down held items. |
 | **No compatible stacks** | Look for a stack with at least two items and a compatible empty slot. A lock, uncertain item details or a specialty restriction can rule out an apparent match. |
@@ -17,11 +17,23 @@
 | Fewer openings than presses | Check confirmed merges and remaining capacity. A parent can fill up or a transfer can be interrupted. Extra presses do not create a standing order. |
 | Unexpected language | Enter `/loadsmith lang en` or `/loadsmith lang fr`. Reopen the Key Bindings panel if its labels are stale. The AddOns list stays in English. |
 
+## Forge preview only
+
+**Shift-click does nothing.** Check [which build is installed](https://github.com/LML-Studio/Loadsmith/wiki/Installation). The published 3.0.0 ZIP has no Shift-click tools. In the [preview](https://github.com/LML-Studio/Loadsmith/wiki/Forge-preview), wait until the queue is idle. Hover over the armor, then hold Shift while pressing and releasing the left mouse button on the same control. A Shift keybinding still performs its ordinary action.
+
+| Symptom | Check |
+| --- | --- |
+| The picker closes or an item is missing | A bag event can dismiss the list. Reopen it once the bags settle. Check for an unlocked, eligible stack of at least two. |
+| Fill used something else | Your preference can run out or lack a compatible opening. LoadSmith falls back to food and drink, then other eligible stacks. **Auto** clears the preference. |
+| **Free 1** is locked but I have two partial stacks | Free 1 needs a tracked single. Only use Shift-click on the right if you want **all** compatible partial stacks consolidated, including manually separated items. |
+| **Stack All** finished without opening space | Check quantities. A merge can fill one stack while leaving a remainder in the other. Mismatched links, binding states or stack limits also prevent consolidation. |
+| The tools shrink or the flame is steady | Hover over the armor to reveal the tools. Check `/lsm motion` and the client’s reduced-motion preference. Continuous fire requires a reliable reading of zero openings. |
+
 ## When a count changes during a refresh
 
 `/lsm status` only reports what it can see. If a bag briefly disappears, a lower count can recover once the original bag returns. Reading status leaves tracking intact.
 
-If a new single appears before its item link loads, wait for the current transfer to finish. After four seconds, an unresolved transfer stops. Inspect the items before using manual bag controls. See [fixes and recovery](https://github.com/LML-Studio/LoadSmith/wiki/Field-notes).
+If a new single appears before its item link loads, wait for the current transfer to finish. After four seconds, an unresolved transfer stops. Inspect the items before using manual bag controls. See [fixes and recovery](https://github.com/LML-Studio/Loadsmith/wiki/Field-notes).
 
 ## Report a reproducible issue
 
@@ -30,9 +42,9 @@ Search [existing issues](https://github.com/LML-Studio/LoadSmith/issues) for you
 Copy the outline below. Use generic item descriptions and approximate timing. A small example with quantities helps more than a full log.
 
 ```text
-Addon version and Forever build
+Addon version, published ZIP or preview revision, and Forever build
 Client language and LoadSmith language
-Input used (button, key or command)
+Input used (button, key or command), including whether Shift was held
 Bag types, free general/specialized slots and stack sizes before
 Steps, number of presses and approximate spacing
 Any loot, sorting, bag change, combat or cursor activity
@@ -43,4 +55,4 @@ Does it repeat? Any other inventory addons involved?
 
 Keep reports public-safe. Omit character and account names, item identifiers tied to a character, local paths, SavedVariables, WTF files, logs and tokens. Crop screenshots to the forge and remove chat or identifying details.
 
-[Home](https://github.com/LML-Studio/LoadSmith/wiki) · [Controls](https://github.com/LML-Studio/LoadSmith/wiki/Controls) · [Inventory and queue](https://github.com/LML-Studio/LoadSmith/wiki/Inventory)
+[Home](https://github.com/LML-Studio/Loadsmith/wiki) · [Controls](https://github.com/LML-Studio/Loadsmith/wiki/Controls) · [Inventory and queue](https://github.com/LML-Studio/Loadsmith/wiki/Inventory)

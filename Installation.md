@@ -1,6 +1,6 @@
 # Install, update or remove
 
-**[Download LoadSmith-3.0.0.zip](https://github.com/LML-Studio/LoadSmith/releases/download/v3.0.0/LoadSmith-3.0.0.zip)** · [Release page](https://github.com/LML-Studio/LoadSmith/releases/tag/v3.0.0) · [Compatibility](https://github.com/LML-Studio/LoadSmith/wiki/Validation)
+**[Download LoadSmith-3.0.0.zip](https://github.com/LML-Studio/LoadSmith/releases/download/v3.0.0/LoadSmith-3.0.0.zip)** · [Release page](https://github.com/LML-Studio/LoadSmith/releases/tag/v3.0.0) · [Compatibility](https://github.com/LML-Studio/Loadsmith/wiki/Validation)
 
 Use the packaged release asset. GitHub’s automatic **Source code** archives include the repository and an extra outer directory.
 
@@ -10,7 +10,7 @@ Use the packaged release asset. GitHub’s automatic **Source code** archives in
 2. Extract the ZIP there. Keep the folder named **LoadSmith** so the game can find the manifests, textures and fonts.
 3. Check that the path ends in `_forever_/Interface/AddOns/LoadSmith/LoadSmith.toc`. An extra `LoadSmith-3.0.0/` or second `LoadSmith/` in that path will break discovery.
 4. Start Forever and enable **LoadSmith** in the AddOns list. No companion addon is required.
-5. Log in and type `/loadsmith`. Hover over the number. Once the game has loaded all bags, compare `/lsm status` with your backpack and equipped bags. Try the [three-slot walkthrough](https://github.com/LML-Studio/LoadSmith/wiki) before relying on it for loot.
+5. Log in and type `/loadsmith`. Hover over the number. Once the game has loaded all bags, compare `/lsm status` with your backpack and equipped bags. Try the [three-slot walkthrough](https://github.com/LML-Studio/Loadsmith/wiki) before relying on it for loot.
 
 ### Check the download
 
@@ -31,6 +31,14 @@ Compare all 64 characters, ignoring letter case. If they differ, stop and check 
 The ZIP contains **27 files** in one folder. Expect three manifests, two Lua files, `Bindings.xml` and a `Media/` folder with 17 textures, two fonts and their two license files.
 
 [See the source review checklist and reusable AI prompt](https://github.com/LML-Studio/LoadSmith/blob/main/docs/Review.md)
+
+## Identify the Forge preview
+
+The [preview under review](https://github.com/LML-Studio/Loadsmith/pull/6) shares the 3.0.0 version number. Its AddOns notes begin with **LOCAL TEST**. The preview folder contains **28 files**, including `Media/Embers.tga`. The published release contains 27. The checksum above applies only to the published ZIP.
+
+If you are reviewing the [preview code](https://github.com/LML-Studio/Loadsmith/commit/317387f560a79e411aacf97fc994a359dfe1b5b8), finish pending transfers and close the game before switching builds. Keep a backup of your current addon and per-character settings. Replace the complete `LoadSmith` folder with the single reviewed folder of that name. The game only needs the addon folder. Keep the project’s documentation and tests outside `AddOns`.
+
+**To return to the release**, close the game, move the preview folder outside `AddOns` and extract a fresh copy of the published ZIP. The builds share the same per-character save. Leave it in place and check your inventory before using **Fill**. Replacing the addon cannot undo a merge or recreate a manually separated stack. [What to check in the preview](https://github.com/LML-Studio/Loadsmith/wiki/Forge-preview)
 
 ## Upgrading to LoadSmith 3
 
@@ -53,4 +61,4 @@ The ZIP contains **27 files** in one folder. Expect three manifests, two Lua fil
 
 To consolidate tracked singles before removing the addon, use **Free 1** once per opening and check the results. Any remaining stacks can be handled with the game’s own bag controls.
 
-[Home](https://github.com/LML-Studio/LoadSmith/wiki) · [Controls](https://github.com/LML-Studio/LoadSmith/wiki/Controls) · [Troubleshooting](https://github.com/LML-Studio/LoadSmith/wiki/Troubleshooting)
+[Home](https://github.com/LML-Studio/Loadsmith/wiki) · [Controls](https://github.com/LML-Studio/Loadsmith/wiki/Controls) · [Troubleshooting](https://github.com/LML-Studio/Loadsmith/wiki/Troubleshooting)
