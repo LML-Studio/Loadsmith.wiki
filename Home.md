@@ -1,16 +1,16 @@
-# Warplate of Burden — Loadsmith
+# LoadSmith
 
-**[Download Loadsmith 2.0.1 for WoW Forever](https://github.com/LML-Studio/Loadsmith/releases/download/v2.0.1/Loadsmith-2.0.1.zip)** · [Install or update](https://github.com/LML-Studio/Loadsmith/wiki/Installation) · [Release notes](https://github.com/LML-Studio/Loadsmith/releases/tag/v2.0.1)
+**[Download LoadSmith 3.0.0 for WoW Forever](https://github.com/LML-Studio/LoadSmith/releases/download/v3.0.0/LoadSmith-3.0.0.zip)** · [Install or update](https://github.com/LML-Studio/LoadSmith/wiki/Installation) · [Release notes](https://github.com/LML-Studio/LoadSmith/releases/tag/v3.0.0)
 
-Extract the single `FullBags` folder into `_forever_/Interface/AddOns/` with the game closed. Start Forever and type **`/loadsmith`**.
+Extract the single `LoadSmith` folder into `_forever_/Interface/AddOns/` with the game closed. Start Forever and type **`/loadsmith`** or **`/lsm`**. [Switching from an older version?](https://github.com/LML-Studio/LoadSmith/wiki/Installation)
 
 | To do this | Use this | What happens |
 | --- | --- | --- |
-| Occupy empty slots | **Fill** · `/fb fill` | Splits one item at a time, with food and drink first. |
-| Make room for loot | **Free 1** · `/fb free` | Returns one tracked single to its original stack. Press three times for up to three slots. |
-| Cancel further moves | **Stop** · `/fb stop` | Clears the queue. A move already sent may still finish. |
+| Occupy empty slots | **Fill** · `/lsm fill` | Splits one item at a time, with food and drink first. |
+| Make room for loot | **Free 1** · `/lsm free` | Returns one tracked single to its original stack. Press three times for up to three slots. |
+| Cancel further moves | **Stop** · `/lsm stop` | Clears the queue. A move already sent may still finish. |
 
-![English simulation of the forge showing three free slots and the folded mode](https://raw.githubusercontent.com/LML-Studio/Loadsmith/main/docs/images/anatomy.png)
+![English simulation of the forge showing three free slots and the folded mode](https://raw.githubusercontent.com/LML-Studio/LoadSmith/main/docs/images/anatomy.png)
 
 ## Your first three slots
 
@@ -23,20 +23,20 @@ Try this out of combat, with an empty cursor. Start with exactly three empty gen
 | First Free 1 confirmed | `2` · `1` · `1` · empty | 1 |
 | Two more confirmed | `4` · empty · empty · empty | 3 |
 
-This example shows quantities. The order of the returned singles can vary. Leave your bags alone while moves settle. **Free slots stay open** until you collect something, move items yourself or ask Loadsmith to fill again.
+This example shows quantities. The order of the returned singles can vary. Leave your bags alone while moves settle. **Free slots stay open** until you collect something, move items yourself or ask LoadSmith to fill again.
 
-The fire at **0 FULL** means every measured slot is occupied. Loadsmith does not inspect your chest piece or verify a Strength bonus. If the forge reads **3 FREE** and **0 GENERAL**, all three openings are specialized. Hover over **Free 1** to see which type of slot it expects to open next.
+The fire at **0 FULL** means every measured slot is occupied. LoadSmith does not inspect your chest piece or verify a Strength bonus. If the forge reads **3 FREE** and **0 GENERAL**, all three openings are specialized. Hover over **Free 1** to see which type of slot it expects to open next.
 
 ## Field guide
 
 | I want to… | Read |
 | --- | --- |
-| Choose keys, switch languages, shrink or hide the forge | [Controls and display](https://github.com/LML-Studio/Loadsmith/wiki/Controls) |
-| Find out why a move stopped or a button is locked | [Troubleshooting](https://github.com/LML-Studio/Loadsmith/wiki/Troubleshooting) |
-| Understand what can be split and merged | [Inventory and queue](https://github.com/LML-Studio/Loadsmith/wiki/Inventory) |
-| Check build coverage or test the addon in game | [Compatibility and validation](https://github.com/LML-Studio/Loadsmith/wiki/Validation) |
-| Check known issues, workarounds and proposed features | [Field notes](https://github.com/LML-Studio/Loadsmith/wiki/Field-notes) |
+| Choose keys, switch languages, shrink or hide the forge | [Controls and display](https://github.com/LML-Studio/LoadSmith/wiki/Controls) |
+| Find out why a move stopped or a button is locked | [Troubleshooting](https://github.com/LML-Studio/LoadSmith/wiki/Troubleshooting) |
+| Understand what can be split and merged | [Inventory and queue](https://github.com/LML-Studio/LoadSmith/wiki/Inventory) |
+| Check build coverage or test the addon in game | [Compatibility and validation](https://github.com/LML-Studio/LoadSmith/wiki/Validation) |
+| Read about the four fixes, recovery steps and proposed features | [Field notes](https://github.com/LML-Studio/LoadSmith/wiki/Field-notes) |
 
 English is the default. Use `/loadsmith lang fr` for French or `/loadsmith lang en` for English.
 
-**Developer** · Mini II - Forever - PvE · [Review an addon safely](https://github.com/LML-Studio/Loadsmith/blob/main/docs/Review.md) · [Source](https://github.com/LML-Studio/Loadsmith/tree/main/FullBags) · [Issues](https://github.com/LML-Studio/Loadsmith/issues)
+**Developer** · Mini II - Forever - PvE · [Review an addon safely](https://github.com/LML-Studio/LoadSmith/blob/main/docs/Review.md) · [Source](https://github.com/LML-Studio/LoadSmith/tree/main/LoadSmith) · [Issues](https://github.com/LML-Studio/LoadSmith/issues)

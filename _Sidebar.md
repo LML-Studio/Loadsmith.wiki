@@ -1,18 +1,18 @@
-**[Loadsmith · 2.0.1](https://github.com/LML-Studio/Loadsmith/wiki)**
+**[LoadSmith · 3.0.0](https://github.com/LML-Studio/LoadSmith/wiki)**
 
-[Download ZIP](https://github.com/LML-Studio/Loadsmith/releases/download/v2.0.1/Loadsmith-2.0.1.zip)
+[Download ZIP](https://github.com/LML-Studio/LoadSmith/releases/download/v3.0.0/LoadSmith-3.0.0.zip)
 
 **Playing**
 
-- [Install or update](https://github.com/LML-Studio/Loadsmith/wiki/Installation)
-- [Controls and display](https://github.com/LML-Studio/Loadsmith/wiki/Controls)
-- [Known issues and ideas](https://github.com/LML-Studio/Loadsmith/wiki/Field-notes)
-- [Troubleshooting](https://github.com/LML-Studio/Loadsmith/wiki/Troubleshooting)
+- [Install or update](https://github.com/LML-Studio/LoadSmith/wiki/Installation)
+- [Controls and display](https://github.com/LML-Studio/LoadSmith/wiki/Controls)
+- [Fixes and future ideas](https://github.com/LML-Studio/LoadSmith/wiki/Field-notes)
+- [Troubleshooting](https://github.com/LML-Studio/LoadSmith/wiki/Troubleshooting)
 
 **Under the plate**
 
-- [Inventory and queue](https://github.com/LML-Studio/Loadsmith/wiki/Inventory)
-- [Compatibility and validation](https://github.com/LML-Studio/Loadsmith/wiki/Validation)
-- [Source](https://github.com/LML-Studio/Loadsmith/tree/main/FullBags)
-- [Issues](https://github.com/LML-Studio/Loadsmith/issues)
-- [Safety and AI review](https://github.com/LML-Studio/Loadsmith/blob/main/docs/Review.md)
+- [Inventory and queue](https://github.com/LML-Studio/LoadSmith/wiki/Inventory)
+- [Compatibility and validation](https://github.com/LML-Studio/LoadSmith/wiki/Validation)
+- [Source](https://github.com/LML-Studio/LoadSmith/tree/main/LoadSmith)
+- [Issues](https://github.com/LML-Studio/LoadSmith/issues)
+- [Safety and AI review](https://github.com/LML-Studio/LoadSmith/blob/main/docs/Review.md)
